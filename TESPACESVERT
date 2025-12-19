@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espaces Verts & Multiservices</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Espaces Verts & Multiservices</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Votre partenaire pour vos jardins et petits travaux</h2>
+    <p>Entretien d’espaces verts – Multiservices – Devis gratuit</p>
+</section>
+
+<section class="content">
+    <h3>Pourquoi nous choisir ?</h3>
+    <ul>
+        <li>✔ Travail soigné et professionnel</li>
+        <li>✔ Intervention rapide</li>
+        <li>✔ Prix transparents</li>
+        <li>✔ Devis gratuit</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 Espaces Verts & Multiservices</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Nos Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Nos Services</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Espaces Verts</h2>
+    <ul>
+        <li>Tonte de pelouse</li>
+        <li>Taille de haies et arbustes</li>
+        <li>Désherbage</li>
+        <li>Nettoyage de jardin</li>
+    </ul>
+
+    <h2>Multiservices</h2>
+    <ul>
+        <li>Petit bricolage</li>
+        <li>Nettoyage extérieur / intérieur</li>
+        <li>Aide au déménagement</li>
+        <li>Petits travaux divers</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 Espaces Verts & Multiservices</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Tarifs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Tarifs & Devis</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="content">
+    <p>Les tarifs varient selon la prestation et la surface.</p>
+    <p><strong>✔ Devis gratuit et sans engagement</strong></p>
+
+    <ul>
+        <li>Entretien de jardin : à partir de XX €</li>
+        <li>Taille de haies : sur devis</li>
+        <li>Multiservices : à partir de XX € / heure</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 Espaces Verts & Multiservices</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Contact</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="content">
+    <p>📞 Téléphone : 06 XX XX XX XX</p>
+    <p>📧 Email : contact@exemple.fr</p>
+    <p>📍 Zone d’intervention : votre ville et alentours</p>
+</section>
+
+<footer>
+    <p>© 2025 Espaces Verts & Multiservices</p>
+</footer>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: #c8e6c9;
+    padding: 50px;
+    text-align: center;
+}
+
+.content {
+    padding: 30px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+footer {
+    background: #ddd;
+    text-align: center;
+    padding: 10px;
+}
